@@ -14,19 +14,19 @@
     <td align="center"><img src="https://skillicons.dev/icons?i=html" width="48"/><br/>HTML5</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=css" width="48"/><br/>CSS3</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=react" width="48"/><br/>React</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br/>Node.js</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="48"/><br/>Postman</td>
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=express" width="48"/><br/>Express</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br/>Tailwind</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=bootstrap" width="48"/><br/>Bootstrap</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=svelte" width="48"/><br/>Svelte</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=typescript" width="48"/><br/>TypeScript</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=firebase" width="48"/><br/>Firebase</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=supabase" width="48"/><br/>Supabase</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="48"/><br/>MySQL</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48"/><br/>Git</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=linux" width="48"/><br/>Linux</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="48"/><br/>Postman</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=php" width="48"/><br/>PHP</td>
   </tr>
 </table>
 </div>
